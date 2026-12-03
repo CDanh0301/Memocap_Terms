@@ -1,1 +1,0 @@
-# Memocap_Terms
